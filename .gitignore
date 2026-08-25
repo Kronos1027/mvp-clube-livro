@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Production
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc
+.DS_Store
+*.pem
+.vscode/
+.idea/
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local env files
+.env*.local
+.env
+
+# Vercel
+.vercel
+
+# Z-scripts (sandbox internal)
+.zscripts/
+dev.log
+server.log
+
+# Other projects (not part of this repo)
+Kronosuniverse/
+download/
+scripts/
+skills/
+upload/
+work/
+worklog.md
+binutils-mingw-w64-x86-64_2.44-3+12+b1_amd64.deb
+g++-mingw-w64-x86-64-posix_14.2.0-19+27+b1_amd64.deb
+g++-mingw-w64-x86-64_14.2.0-17+27_all.deb
+gcc-mingw-w64-x86-64-posix-runtime_14.2.0-19+27+b1_amd64.deb
+gcc-mingw-w64-x86-64-posix_14.2.0-19+27+b1_amd64.deb
+gcc-mingw-w64-x86-64-win32-runtime_14.2.0-19+27+b1_amd64.deb
+gcc-mingw-w64-x86-64_14.2.0-17+27_all.deb
+gcc-mingw-w64-x86-64_14.2.0-19+27+b1_amd64.deb
+libgl-dev_1.7.0-1+b2_amd64.deb
+libglvnd-dev_1.7.0-1+b2_amd64.deb
+mingw-w64-common_12.0.0-5_all.deb
+mingw-w64-x86-64-dev_12.0.0-5_all.deb
+mingw-w64_12.0.0-5_all.deb
+db/*.db
+*.deb
+.env.local
